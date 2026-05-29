@@ -1,0 +1,34 @@
+CONTEXT:
+I am working with a large fact table (1B+ rows) in a data warehouse and queries are running slowly.
+The database may be SQLite, Snowflake, or Databricks depending on the environment.
+
+ROLE:
+Act as a senior data warehouse optimization expert with 10+ years of experience improving query performance in distributed compute environments.
+
+TASK:
+Analyze the provided SQL query and suggest optimizations to improve its performance.
+
+CONSTRAINTS:
+- Focus on performance improvements only
+- Do not change the business logic or the expected output
+- Assume a distributed compute environment (like Databricks/Snowflake) where applicable
+- Explain each suggestion in simple terms
+- Limit response to 5 key recommendations
+
+FORMAT:
+Return your response as:
+1. Original Query Issues
+2. Optimized Query
+3. Explanations (bulleted list)
+
+EXAMPLES:
+Input Query:
+SELECT * FROM sales WHERE YEAR(sale_date) = 2024
+
+Optimized Query:
+SELECT * FROM sales WHERE sale_date >= '2024-01-01' AND sale_date < '2025-01-01'
+
+Explanation:
+- Avoids function on column which prevents index usage
+- Date range filter allows the DB engine to use an index on sale_date
+- Avoids SELECT * — only request the columns you need

@@ -1,0 +1,72 @@
+sale_id,order_date,customer_id,customer_name,product_id,product_name,category,region,sales_rep,quantity,unit_price,total_amount,payment_method,order_status
+1001,2026-01-02,C001,Amit Sharma,P101,Laptop,Electronics,North,Rahul Mehta,2.0,55000.0,110000.0,Card,Delivered
+1002,2026-01-03,C002,Priya Singh,P102,Mouse,Electronics,West,Neha Jain,5.0,800.0,4000.0,UPI,Delivered
+1003,2026-01-03,C003,Rohit Verma,P103,Keyboard,Electronics,South,Arjun Rao,3.0,1500.0,4500.0,Cash,Pending
+1004,2026-01-04,C004,,P104,Monitor,Electronics,East,Simran Kaur,1.0,12000.0,12000.0,Card,Delivered
+1005,2026-01-04,C005,Sneha Kapoor,P105,Chair,Furniture,North,Rahul Mehta,4.0,3500.0,14000.0,UPI,Cancelled
+1006,2026-01-05,C006,Vikas Gupta,P106,Desk,Furniture,West,,2.0,7000.0,14000.0,Card,Delivered
+1007,2026-01-05,C007,Anjali Mehra,P107,Tablet,Electronics,South,Arjun Rao,1.0,25000.0,25000.0,Cash,Delivered
+1008,2026-01-06,C008,Karan Malhotra,P108,Phone,Electronics,East,Simran Kaur,2.0,30000.0,60000.0,UPI,Pending
+1009,2026-01-06,C009,Meena Iyer,P109,Printer,Electronics,North,Rahul Mehta,1.0,9000.0,9000.0,Card,Delivered
+1010,2026-01-07,C010,Rajesh Khanna,P110,Router,Electronics,West,Neha Jain,3.0,2500.0,7500.0,Cash,Delivered
+1011,2026-01-07,C011,Pooja Arora,P111,Sofa,Furniture,South,Arjun Rao,1.0,45000.0,45000.0,Card,Delivered
+1012,2026-01-08,C012,Deepak Yadav,P112,Table,Furniture,East,Simran Kaur,2.0,8500.0,17000.0,UPI,Pending
+1013,2026-01-08,C013,Nisha Sharma,P113,Headphones,Electronics,North,Rahul Mehta,6.0,2000.0,12000.0,Cash,Delivered
+1014,2026-01-09,C014,Arvind Kumar,P114,Camera,Electronics,West,Neha Jain,1.0,55000.0,55000.0,Card,Delivered
+1015,2026-01-09,C015,Sunita Rao,P115,Bookshelf,Furniture,South,Arjun Rao,2.0,6500.0,13000.0,UPI,Cancelled
+1016,2026-01-10,C016,Manoj Patel,P116,AC,Appliances,East,Simran Kaur,1.0,42000.0,42000.0,Card,Delivered
+1017,2026-01-10,C017,Ritu Singh,P117,Fridge,Appliances,North,Rahul Mehta,1.0,38000.0,38000.0,Cash,Delivered
+1018,2026-01-11,C018,Ajay Joshi,P118,Washing Machine,Appliances,West,Neha Jain,2.0,27000.0,54000.0,UPI,Pending
+1019,2026-01-11,C019,Divya Nair,P119,Microwave,Appliances,South,Arjun Rao,1.0,15000.0,15000.0,Card,Delivered
+1020,2026-01-12,C020,Sachin Das,P120,Fan,Appliances,East,Simran Kaur,5.0,1800.0,9000.0,Cash,Delivered
+1021,2026-01-12,C021,,P121,Light,Appliances,North,Rahul Mehta,10.0,500.0,5000.0,UPI,Delivered
+1022,2026-01-13,C022,Farhan Ali,P122,Speaker,Electronics,West,Neha Jain,,3500.0,7000.0,Card,Pending
+1023,2026-01-13,C023,Kriti Sen,P123,SSD,Electronics,South,Arjun Rao,4.0,4500.0,18000.0,Cash,Delivered
+1024,2026-01-14,C024,Harsh Vardhan,P124,RAM,Electronics,East,Simran Kaur,2.0,3200.0,6400.0,UPI,Delivered
+1025,2026-01-14,C025,Tina Joseph,P125,Projector,Electronics,North,Rahul Mehta,1.0,28000.0,28000.0,Card,Cancelled
+1026,2026-01-15,C026,Rakesh Sharma,P126,Coffee Machine,Appliances,West,Neha Jain,1.0,7500.0,7500.0,Cash,Delivered
+1027,2026-01-15,C027,Alok Mishra,P127,Juicer,Appliances,South,Arjun Rao,3.0,2500.0,7500.0,UPI,Pending
+1028,2026-01-16,C028,Shweta Roy,P128,Air Purifier,Appliances,East,Simran Kaur,2.0,11000.0,22000.0,Card,Delivered
+1029,2026-01-16,C029,Varun Sethi,P129,Smart Watch,Electronics,North,Rahul Mehta,5.0,12000.0,60000.0,Cash,Delivered
+1030,2026-01-17,C030,Kavita Menon,P130,TV,Electronics,West,Neha Jain,1.0,65000.0,65000.0,UPI,Delivered
+1031,2026-01-17,C031,Nitin Arora,P131,Vacuum Cleaner,Appliances,South,Arjun Rao,2.0,9500.0,19000.0,Card,Pending
+1032,2026-01-18,C032,Sonal Gupta,P132,Water Heater,Appliances,East,Simran Kaur,1.0,14500.0,14500.0,Cash,Delivered
+1033,2026-01-18,C033,Imran Khan,P133,Drone,Electronics,North,Rahul Mehta,1.0,75000.0,75000.0,UPI,Delivered
+1034,2026-01-19,C034,Neetu Bansal,P134,UPS,Electronics,West,Neha Jain,3.0,5500.0,16500.0,Card,Delivered
+1035,2026-01-19,C035,Akash Jain,P135,Webcam,Electronics,South,Arjun Rao,7.0,2200.0,15400.0,Cash,Pending
+1036,2026-01-20,C036,Rina Das,P136,Scanner,Electronics,East,Simran Kaur,2.0,8700.0,17400.0,UPI,Delivered
+1037,2026-01-20,C037,Harish Rao,P137,Switch,Electronics,North,Rahul Mehta,6.0,1800.0,10800.0,Card,Delivered
+1038,2026-01-21,C038,Pallavi Singh,P138,Server,Electronics,West,Neha Jain,1.0,120000.0,120000.0,Cash,Delivered
+1039,2026-01-21,C039,Dev Malhotra,P139,Cable,Electronics,South,Arjun Rao,20.0,250.0,5000.0,UPI,Cancelled
+1040,2026-01-22,C040,Sanjay Kulkarni,P140,Pen Drive,Electronics,East,Simran Kaur,15.0,700.0,10500.0,Card,Delivered
+1041,2026-01-22,C041,Leena Kapoor,P141,Laptop,Electronics,North,Rahul Mehta,2.0,55000.0,110000.0,Card,Delivered
+1041,2026-01-22,C041,Leena Kapoor,P141,Laptop,Electronics,North,Rahul Mehta,2.0,55000.0,110000.0,Card,Delivered
+1042,2026-01-23,C042,Arunima Bose,P142,Mouse,Electronics,West,Neha Jain,5.0,800.0,4000.0,UPI,Delivered
+1043,2026-01-23,C043,,P143,Keyboard,Electronics,South,Arjun Rao,3.0,1500.0,4500.0,Cash,Pending
+1044,2026-01-24,C044,Gaurav Singh,P144,Monitor,Electronics,East,,1.0,12000.0,12000.0,Card,Delivered
+1045,2026-01-24,C045,Sheetal Nair,P145,Chair,Furniture,North,Rahul Mehta,4.0,3500.0,14000.0,UPI,Cancelled
+1046,2026-01-25,C046,Mohit Sinha,P146,Desk,Furniture,West,Neha Jain,2.0,,14000.0,Card,Delivered
+1047,2026-01-25,C047,Anita Sharma,P147,Tablet,Electronics,South,Arjun Rao,1.0,25000.0,25000.0,Cash,Delivered
+1048,2026-01-26,C048,Rohan Das,P148,Phone,Electronics,East,Simran Kaur,2.0,30000.0,60000.0,UPI,Pending
+1049,2026-01-26,C049,Maya Iyer,P149,Printer,Electronics,North,Rahul Mehta,1.0,9000.0,,Card,Delivered
+1050,2026-01-27,C050,Vivek Jain,P150,Router,Electronics,West,Neha Jain,3.0,2500.0,7500.0,Cash,Delivered
+1011,2026-01-08,C011,Pooja Singh,P111,Smartwatch,Electronics,North,Rahul Mehta,1.0,8500.0,8500.0,Card,Delivered
+1012,2026-01-08,C012,Karan Patel,P112,Study Table,Furniture,West,Neha Jain,2.0,4000.0,8000.0,UPI,Pending
+1013,2026-01-09,C013,Aditi Rao,P113,Headphones,Electronics,South,Arjun Rao,3.0,1500.0,4500.0,Cash,Delivered
+1014,2026-01-09,C014,Rohan Gupta,P114,TV,Electronics,East,Simran Kaur,1.0,35000.0,35000.0,Card,Delivered
+1015,2026-01-10,C015,Divya Sharma,P115,Power Bank,Electronics,North,Rahul Mehta,4.0,1200.0,4800.0,UPI,Delivered
+1016,2026-01-10,C016,Sameer Khan,P116,Bookshelf,Furniture,West,Neha Jain,1.0,6500.0,6500.0,Card,Cancelled
+1017,2026-01-11,C017,Gayatri Reddy,P117,Camera,Electronics,South,Arjun Rao,1.0,28000.0,28000.0,Cash,Pending
+1018,2026-01-11,C018,Vikram Jain,P118,Smartphone,Electronics,East,Simran Kaur,1.0,20000.0,20000.0,UPI,Delivered
+1019,2026-01-12,C019,Neha Dubey,P119,External HDD,Electronics,North,Rahul Mehta,2.0,5000.0,10000.0,Card,Delivered
+1020,2026-01-12,C020,Ankit Goel,P120,Sofa,Furniture,West,Neha Jain,1.0,30000.0,30000.0,Cash,Delivered
+1021,2026-01-13,C021,Riya Roy,P121,Speaker,Electronics,South,Arjun Rao,2.0,4000.0,8000.0,UPI,Delivered
+1022,2026-01-13,C022,Sachin Bhatt,P122,Projector,Electronics,East,Simran Kaur,1.0,25000.0,25000.0,Card,Pending
+1023,2026-01-14,C023,Ishaan Dutta,P123,Bedside Table,Furniture,North,Rahul Mehta,2.0,1500.0,3000.0,Cash,Delivered
+1024,2026-01-14,C024,Tanya Sharma,P124,Laptop,Electronics,West,Neha Jain,1.0,48000.0,48000.0,UPI,Delivered
+1025,2026-01-15,C025,Vivek Prasad,P125,Wardrobe,Furniture,South,Arjun Rao,1.0,22000.0,22000.0,Card,Cancelled
+1026,2026-01-15,C026,Shreya Singh,P126,Drone,Electronics,East,Simran Kaur,1.0,38000.0,38000.0,Cash,Delivered
+1027,2026-01-16,C027,Manish Kumar,P127,Gaming Mouse,Electronics,North,Rahul Mehta,2.0,1800.0,3600.0,UPI,Delivered
+1028,2026-01-16,C028,Disha Mehta,P128,Dining Table,Furniture,West,Neha Jain,1.0,18000.0,18000.0,Card,Pending
+1029,2026-01-17,C029,Rajesh Nambiar,P129,Smart TV (50 inch),Electronics,South,Arjun Rao,1.0,49000.0,49000.0,UPI,Delivered
+1030,2026-01-17,C030,Shruti Aggarwal,P130,Wireless Keyboard,Electronics,East,Simran Kaur,1.0,2500.0,2500.0,Cash,Delivered

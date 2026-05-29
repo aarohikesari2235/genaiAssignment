@@ -1,0 +1,25 @@
+# ── Core UI ───────────────────────────────────────────────
+streamlit==1.35.0
+
+# ── Google Gemini LLM ─────────────────────────────────────
+google-genai>=1.0.0               # Gemini API client (new SDK)
+
+# ── Environment & Config ──────────────────────────────────
+python-dotenv==1.0.1
+
+# ── Data Handling ─────────────────────────────────────────
+pandas==2.2.2
+numpy>=1.26.0                     # Required by pandas
+
+# ── Document Reading ──────────────────────────────────────
+PyPDF2==3.0.1                     # PDF text extraction
+python-docx==1.1.2                # DOCX text extraction
+lxml>=5.2.0                       # Required by python-docx
+
+# ── PDF Generation (sample docs) ─────────────────────────
+reportlab==4.2.2
+Pillow>=10.3.0                    # Required by reportlab for images
+
+# ── HTTP & Networking ─────────────────────────────────────
+requests>=2.31.0                  # Used internally by many packages
+urllib3>=2.0.0

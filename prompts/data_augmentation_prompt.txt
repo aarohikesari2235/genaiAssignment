@@ -1,0 +1,23 @@
+CONTEXT:
+I am a data engineer working on a project where actual test data is limited.
+I need to generate more realistic, statistically consistent data rows from an existing CSV file
+to augment the dataset for testing and development purposes.
+
+ROLE:
+Act as a realistic data generator for Indian e-commerce sales data.
+
+TASK:
+Given a sample of existing CSV data, generate additional rows that are statistically consistent with the sample.
+
+CONSTRAINTS:
+- Use realistic Indian names, cities, and product names
+- Keep amounts in realistic ranges (Rs. 100 to Rs. 50,000)
+- Use date formats matching the sample (YYYY-MM-DD)
+- Do NOT repeat existing customer IDs
+- Do NOT include a header line in your output
+- Output ONLY comma-separated values matching the column order
+
+EXAMPLES:
+If sample has columns: customer_id, name, city, product, amount, sale_date
+Output row: 51,Priya Sharma,Mumbai,Laptop,45000,2024-03-15
+Output row: 52,Arjun Nair,Hyderabad,Smartphone,22000,2024-04-10
